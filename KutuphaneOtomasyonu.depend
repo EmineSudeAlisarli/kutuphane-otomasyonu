@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1750615625 source:c:\users\hp\onedrive\masaüstü\avp\kutuphaneotomasyonu\main.c
+	<stdio.h>
+	<stdlib.h>
+	<stdbool.h>
+
